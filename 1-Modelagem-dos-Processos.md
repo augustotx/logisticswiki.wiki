@@ -1,8 +1,8 @@
 ## Atendimento
-imagem
+![Atendimento](./modelo.png)
 ## Entrega
-imagem
+![Entrega](./entrega.png)
 ## Pagamento
-imagem
+![Pagamento](./pagamento.png)
 ## Devolução
-imagem
+![Devolução](./logReversa.png)
