@@ -10,5 +10,6 @@ armazene informações e as distribua para as partes envolvidas nos processos.
 Por ultimo, para o sistema de pagamento, utilizaremos a arquitetura de micro serviços,
 que se conectará com API’s de pagamento externas, tornando o sistema mais flexível
 para a adoção de novas tecnologias de pagamento.
-\n
-![image](https://github.com/user-attachments/assets/e92a548a-94fa-4ba2-9452-ceda3a03386d)
+## Projeto de arquitetura
+![image](https://github.com/user-attachments/assets/08180b68-43ad-4ed7-abd7-588051cc2207)
+
