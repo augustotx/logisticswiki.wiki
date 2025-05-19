@@ -31,3 +31,10 @@
 ## Gerênciamento da condição dos veículos
 ![veiculos](https://github.com/user-attachments/assets/fe0218fc-4549-4fbc-bc4f-3f924d300b60)
 
+## Login do funcionário do armazém
+![image](https://github.com/user-attachments/assets/da6eee72-9efb-4cf5-8026-3ad379bf9fa3)
+
+## Gerenciamento de relatórios do inventário
+![image](https://github.com/user-attachments/assets/2171d1b0-b697-447d-aa80-3a0a25887f2c)
+
+
